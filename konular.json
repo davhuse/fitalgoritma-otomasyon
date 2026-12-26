@@ -770,5 +770,125 @@
  {
   "konu": "Kuruyemişleri çiğ yiyene kadar kavurarak yemek kaloriyi artırır mı?",
   "kategori": "beslenme"
+ },
+ {
+  "konu": "Kardiyo antrenmanlarından hemen sonra soğuk suya girmek kas gelişimini ve adaptasyonunu engeller mi?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Kürek ergometresinde (rowing machine) sırtı kamburlaştırmak bel fıtığı riskini yüzde kaç artırır?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Elliptical bisiklette kolları aktif kullanmak harcanan kalori miktarını gerçekten iki katına çıkarır mı?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Yüksek yoğunluklu aralıklı antrenmanları (HIIT) haftada dört günden fazla yapmak tiroid bezlerini yorar mı?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Koşu sırasında topuk üzerine basmak diz eklemlerine binen darbe kuvvetini ne kadar artırır?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Yüzme antrenmanından sonra gelen aşırı açlık hissiyatı yağ yakım sürecini sabote eder mi?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Kardiyo seanslarında burundan nefes alıp vermek laktik asit birikimini geciktirir mi?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Aç karnına yapılan sabah kardiyosu tok karnına yapılandan daha fazla yağ yakımını garanti eder mi?",
+  "kategori": "kardiyo"
+ },
+ {
+  "konu": "Lat Pulldown hareketinde barı göğse değil boyun arkasına çekmek rotator cuff kaslarını sakatlar mı?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Bench Press yaparken ayakları sehpaya kaldırmak gögüs kası aktivasyonunu düşürür mü?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Leg Extension makinesinde sonuna kadar bacağı kilitlemek diz kapağı kıkırdağına zarar verir mi?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Barbell Curl yaparken vücuttan güç almak (momentum kullanmak) kol gelişimini tamamen durdurur mu?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Squat yaparken dizlerin içeriye doğru çökmesi (valgus) kalça kaslarının zayıflığından mı kaynaklanır?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Triceps Pushdown hareketinde dirsekleri öne doğru kaçırmak arka kol çalışmasını hangi oranda düşürür?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Romanian Deadlift hareketinde barı bacaklardan uzaklaştırmak bel omurgasına binen yükü kaç kat artırır?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Kuvvet antrenmanlarında tempo tutmak (örneğin 3 saniyede indirmek) kas hipertrofisini hızlandırır mı?",
+  "kategori": "kuvvet"
+ },
+ {
+  "konu": "Antrenman sonrasında whey protein tozunu su yerine sütle karıştırmak emilim hızını yavaşlatır mı?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Yulafı gece boyunca suda veya sütte bekletmek (overnight oats) nişasta sindirimini nasıl kolaylaştırır?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Kırmızı et yerine bitkisel protein kaynaklarıyla beslenmek kas sentezi kalitesini düşürür mü?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Yapay tatlandırıcı içeren protein tozları bağırsak florasındaki yararlı bakterileri yok eder mi?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Antrenman günü karbonhidratı sıfırlayıp sadece protein almak kas dolgunluğunu ve gücünü bitirir mi?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Meyve şekerini (fruktoz) akşam saatlerinde tüketmek doğrudan karaciğer yağlanmasına yol açar mı?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Günlük su tüketimine limon eklemek vücudun alkali dengesini değiştirerek yağ yakımını tetikler mi?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Süt ürünlerindeki laktoz intoleransı hafif düzeyde bile olsa şişkinlik yaparak karın kaslarını saklar mı?",
+  "kategori": "beslenme"
+ },
+ {
+  "konu": "Derin uyku esnasında salgılanan büyüme hormonu (GH) kas onarımını ve yağ yakımını nasıl yönetir?",
+  "kategori": "toparlanma"
+ },
+ {
+  "konu": "Köpük silindir (foam roller) kullanımı fasya tabakasındaki yapışıklıkları gerçekten açabilir mi?",
+  "kategori": "toparlanma"
+ },
+ {
+  "konu": "Magnezyum glisinat takviyesi kullanmak kas spazmlarını önleyerek uyku kalitesini artırır mı?",
+  "kategori": "toparlanma"
+ },
+ {
+  "konu": "Haftada en az bir gün aktif dinlenme yapmamak overtraining (aşırı antrenman) sendromuna yol açar mı?",
+  "kategori": "toparlanma"
+ },
+ {
+  "konu": "Sürekli aynı kas grubunu çalıştırmak bağ dokularının toparlanma süresini uzatarak sakatlığa neden olur mu?",
+  "kategori": "toparlanma"
+ },
+ {
+  "konu": "Sosyal medyada sürekli fit vücutları incelemek beyindeki dopamin dengesini bozarak spora başlama isteğini kırar mı?",
+  "kategori": "motivasyon"
  }
 ]
